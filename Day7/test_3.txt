@@ -1,0 +1,7 @@
+A is at 100,200
+B is between A and C
+C is between B and D
+D is +30,+60 from A
+E is at 500,600
+F is +10,+20 from G
+X is +5,-10 from B
