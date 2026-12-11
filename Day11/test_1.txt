@@ -1,0 +1,4 @@
+acc = 1538 - acc
+acc = acc + 513
+acc = acc + 48 if acc < 460
+acc = 2109 - acc if acc > 1055
